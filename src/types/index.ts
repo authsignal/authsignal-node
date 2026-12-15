@@ -256,6 +256,7 @@ export interface CreateSessionRequest {
   clientId: string;
   token: string;
   action?: string;
+  skipVerificationCheck?: boolean;
 }
 
 export interface CreateSessionResponse {
@@ -334,6 +335,7 @@ export enum VerificationMethod {
   RECOVERY_CODE = "RECOVERY_CODE",
   DEVICE = "DEVICE",
   WHATSAPP = "WHATSAPP",
+  NONE = "NONE",
 }
 
 export interface WebauthnCredential {
